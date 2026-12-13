@@ -179,7 +179,7 @@ function analysis() {
 }
 function simulator() {
   const r = baseline(company)
-  return `<div class="intro"><div><h1>${t('旺季營運週轉金需求試算', 'Peak-season working capital simulator')}</h1>
+  return `<div class="intro"><div><h1>${t('營運週轉金需求試算', 'Peak-season working capital simulator')}</h1>
  <div class="meta">FY 2025 <b></b> ${t('固定營收與毛利率，調整週轉天數', 'Adjust days at constant sales and gross margin')}</div></div>
  <button class="outline" id="reset">${icon('reset')}${t('重設天數', 'Reset days')}</button></div>
  <div class="tabs firms">${companies.map(([id]) => `<button data-id="${id}" aria-pressed="${company === id}">${badge(id)} · ${id}.TW</button>`).join('')}</div>
