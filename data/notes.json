@@ -1,0 +1,14 @@
+{
+  "unit": "TWD thousands",
+  "wistronPrepayments": {
+    "2022": {"file":"202304_3231_AI1.pdf","page":45,"royalties":204729,"other":2027548},
+    "2023": {"file":"202304_3231_AI1.pdf","page":45,"royalties":184453,"other":1834790},
+    "2024": {"file":"202504_3231_AI1.pdf","page":46,"royalties":161843,"other":3247350},
+    "2025": {"file":"202504_3231_AI1.pdf","page":46,"royalties":135660,"other":3869813}
+  },
+  "inventory2025": {
+    "2317": {"file":"202504_2317_AI1.pdf","page":49,"materials":379973617,"wip":229713356,"finished":367023547,"transit":138655558,"allowance":19791759},
+    "2382": {"file":"202504_2382_AI1.pdf","page":39,"materials":376392165,"wip":4346267,"finished":127509787,"transit":4697579},
+    "3231": {"file":"202504_3231_AI1.pdf","page":38,"materials":202436255,"wip":16619444,"finished":107148362,"transit":29269885}
+  }
+}
