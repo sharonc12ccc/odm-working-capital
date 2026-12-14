@@ -2,7 +2,7 @@
 
 **English** · [繁體中文](README.zh-TW.md)
 
-**Website** — `https://YOUR_USERNAME.github.io/odm-working-capital/` (placeholder until deployment). Share the published URL or append `#simulator` for the calculator. Public GitHub Pages serves a static bundle with no login, server wake-up, external fonts or runtime data requests.
+**Website** — `https://sharonc12ccc.github.io/odm-working-capital/` (placeholder until deployment). Share the published URL or append `#simulator` for the calculator. Public GitHub Pages serves a static bundle with no login, server wake-up, external fonts or runtime data requests.
 
 ![FY 2025 comparison and three-year financial charts](docs/preview.svg)
 
